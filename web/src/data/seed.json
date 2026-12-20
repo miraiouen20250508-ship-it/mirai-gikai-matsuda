@@ -1,0 +1,1672 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "松田町議会の令和8年は、定例会4回（3月・6月・9月・12月）と臨時会5回（4月・6月・7月・10月・11月）の計9会期です。令和9年第1回定例会は開催予定としてのみ触れています。\n3月は一般会計当初予算67億9,000万円（全会計103億7,710万円で過去最大）を賛成全員で可決し、継続審査だったこども・子育て応援条例を修正可決しました。6月はオンデマンド交通事業の調査を求める請願2件を採択し、水道料金改定条例を賛成多数で可決。9月は令和7年度決算9件を全て認定。12月は健康福祉センターのサウナ施設転用計画をめぐる請願・陳情と第7次総合計画が継続審査となり、ボトルドウォーター生産施設条例などが可決されました。\n公式一覧掲載は報告・請願・陳情・選挙等を含め計118件（継続審査の再掲を含む）で、否決・不認定・不採択はありません。賛否は公式に賛成全員／賛成多数の区分のみ公表されているため、その区分を掲載しています。一般質問は定例会4回で通告延べ33人（うち3月は2人が欠席で実施31人）、代表質問の区分は公式ページで確認できませんでした。答弁要旨は未掲載で、通告項目のみ掲載しています。",
+  "sessions": [
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "startDate": "2026-03-03",
+      "endDate": "2026-03-13",
+      "status": "held",
+      "overview": "当初予算と、令和7年から継続審査だったこども・子育て応援条例が焦点。一般会計67億9,000万円は賛成全員で可決。こども・子育て応援条例は委員会修正案・原案とも賛成多数。国民健康保険税条例改正と国保事業特別会計予算も賛成多数で、意見が分かれました。一般質問は通告10人うち2人が欠席で実施8人。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "承認第1号",
+          "title": "専決処分の承認を求めることについて（令和7年度松田町一般会計補正予算（第6号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "承認第2号",
+          "title": "専決処分の承認を求めることについて（令和7年度松田町一般会計補正予算（第7号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "承認第3号",
+          "title": "専決処分の承認を求めることについて（令和7年度松田町上水道事業会計補正予算（第4号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "承認第4号",
+          "title": "専決処分の承認を求めることについて（令和7年度松田町寄簡易水道事業会計補正予算（第3号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第38号",
+          "title": "松田町こども・子育て応援条例",
+          "result": "修正案可決・原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "令和7年第3回定例会で付託され産業厚生常任委員会が13回審査。参考人4名の意見聴取を経て、前文・条文の表現を修正する委員会修正案と、修正箇所を除く原案がいずれも賛成多数で可決。反対討論・賛成討論があった。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第1号",
+          "title": "松田町中高層建築物の日影に関する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第2号",
+          "title": "松田町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第3号",
+          "title": "松田町特定乳児等通園支援事業の運営に関する基準を定める条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第4号",
+          "title": "松田町犯罪被害者等支援条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第5号",
+          "title": "松田町職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第6号",
+          "title": "松田町地区整備計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第7号",
+          "title": "松田町国民健康保険税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第8号",
+          "title": "松田町介護保険条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第9号",
+          "title": "松田町消防団員等公務災害補償条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第10号",
+          "title": "松田町用地取得特別会計条例を廃止する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第11号",
+          "title": "令和7年度松田町一般会計補正予算（第8号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第12号",
+          "title": "令和7年度松田町国民健康保険診療所事業特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第13号",
+          "title": "令和7年度松田町介護保険事業特別会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第14号",
+          "title": "令和7年度松田町後期高齢者医療特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第15号",
+          "title": "令和8年度松田町一般会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "一般会計当初予算67億9,000万円（前年度比+10%、全会計103億7,710万円で町制施行以来初めて100億円を超え過去最大）。ボトルドウォーター生産施設整備5億6,812万円等を計上。予算審査特別委員会は同事業の負担金契約のリスク管理を強く申し入れた。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第16号",
+          "title": "令和8年度松田町国民健康保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第17号",
+          "title": "令和8年度松田町国民健康保険診療所事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第18号",
+          "title": "令和8年度松田町介護保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第19号",
+          "title": "令和8年度松田町後期高齢者医療特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第20号",
+          "title": "令和8年度松田町上水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第21号",
+          "title": "令和8年度松田町寄簡易水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第22号",
+          "title": "令和8年度松田町下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "議案第23号",
+          "title": "松田町健康福祉センターの指定管理者の指定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議案第24号",
+          "title": "松田町寄ロウバイ園の指定管理者の指定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議案第25号",
+          "title": "松田町寄農と交流拠点施設の指定管理者の指定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "中津川定雄",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "町民の生活や経済活動を支える道路づくりの現状と今後について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "吉田功",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町の地域公共交通について（のるーと足柄の収支・今後）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "寺嶋正",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "水資源を有する町の新たな商品開発事業等について（ボトルドウォーター生産施設・寄テニスコート）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "井上栄一",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "新松田駅南口駅前広場整備事業と北口駅周辺整備事業の今後について（欠席のため実施なし）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "秋田谷光彦",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "継承者がおらず空き家になり得る自宅や土地の終活について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "北村和士",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "一般質問での回答を踏まえての来年度の予算及び事業計画について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "平野由里子",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "デジタルの弊害から子どもを守るには",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "田代実",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "耕作放棄地を防止するため農振農用地指定の解除を",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "武尾哲治",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "令和8年度予算案「持続可能な稼ぐマチへの進化」について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        },
+        {
+          "member": "古谷星工人",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "学校給食の現状と町内農畜産物の使用状況について（欠席のため実施なし）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+      ],
+      "notes": "一般質問は公式通告項目を掲載。答弁要旨は未掲載です。議員別賛否は公式審議結果ページで賛成全員／賛成多数の区分のみ公表されているため、その区分を掲載しています。"
+    },
+    {
+      "id": "2026-04-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-04-24",
+      "endDate": "2026-04-24",
+      "status": "held",
+      "overview": "水道・寄簡易水道の料金改定条例2件は継続審査となり、6月臨時会へ持ち越されました。",
+      "bills": [
+        {
+          "id": "2026-04-extra1-1",
+          "number": "承認第5号",
+          "title": "専決処分の承認を求めることについて（松田町税条例の一部を改正する条例）",
+          "result": "原案承認",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+        },
+        {
+          "id": "2026-04-extra1-2",
+          "number": "議案第26号",
+          "title": "松田町水道事業給水条例の一部を改正する条例",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "料金改定審査特別委員会で審査され、6月25日第2回臨時会で原案可決（賛成多数）。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+        },
+        {
+          "id": "2026-04-extra1-3",
+          "number": "議案第27号",
+          "title": "松田町寄簡易水道事業の設置等に関する条例の一部を改正する条例",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "料金改定審査特別委員会で審査され、6月25日第2回臨時会で原案可決（賛成多数）。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+        },
+        {
+          "id": "2026-04-extra1-4",
+          "number": "議案第28号",
+          "title": "工事請負契約の締結について（令和8年度松田町生涯学習センター屋上防水工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+        },
+        {
+          "id": "2026-04-extra1-5",
+          "number": "議案第29号",
+          "title": "令和8年度松田町寄簡易水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "startDate": "2026-06-02",
+      "endDate": "2026-06-05",
+      "status": "held",
+      "overview": "オンデマンド交通事業をめぐる請願2件が賛成全員で採択され、調査特別委員会設置が求められました。一般質問でも地域公共交通・ボトルドウォーター・水道料金改定が問われました。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "請願第1号",
+          "title": "松田町オンデマンドバス事業に関する事実関係の調査及び町民への説明責任の履行を求める請願",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "議会運営委員会報告を経て採択。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "請願第2号",
+          "title": "松田町オンデマンド交通事業に関する調査特別委員会設置を求める請願書",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "議会運営委員会報告を経て採択。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "議案第30号",
+          "title": "松田町印鑑条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "議案第31号",
+          "title": "松田町鳥獣被害対策実施隊設置条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "議案第32号",
+          "title": "物品購入契約の締結について（令和8年度松田町立学校 学習者用コンピュータ等調達）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第33号",
+          "title": "令和8年度松田町一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "同意第1号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "同意第2号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "同意第3号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "同意第4号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "同意第5号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "同意第6号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "同意第7号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "同意第8号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "報告第1号",
+          "title": "専決処分の報告について（損害賠償額の決定）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-16",
+          "number": "報告第2号",
+          "title": "令和7年度松田町一般会計繰越明許費繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-17",
+          "number": "報告第3号",
+          "title": "令和7年度松田町一般会計事故繰越し繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-18",
+          "number": "報告第4号",
+          "title": "令和7年度松田町上水道事業会計予算繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-19",
+          "number": "報告第5号",
+          "title": "令和7年度松田町寄簡易水道事業会計予算繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "id": "2026-06-regular2-20",
+          "number": "発議第1号",
+          "title": "特別市の法制化反対を求める意見書の提出について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "寺嶋正",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "寄自然休養村管理センターの整備や町民の意見をふまえた施策について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "中津川定雄",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町における富士山火山災害対策について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "井上栄一",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "新松田駅南口駅前広場整備事業と北口駅周辺整備事業の今後について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "北村和士",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "子育て世帯が安心して働き暮らせる環境整備について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "吉田功",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町の地域公共交通について（AIオンデマンド交通の実証実験終了後）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "平野由里子",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "多様な学びを保障する制度について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "古谷星工人",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "学校給食の現状と町内農畜産物の使用状況について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "武尾哲治",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "西平畑公園の指定管理運営と観光振興について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        },
+        {
+          "member": "田代実",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "ボトルドウォーター生産施設整備事業、及び水道料金の改定について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+      ],
+      "notes": "一般質問は公式通告項目を掲載。答弁要旨は未掲載です。"
+    },
+    {
+      "id": "2026-06-extra2",
+      "name": "令和8年第2回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-06-25",
+      "endDate": "2026-06-25",
+      "status": "held",
+      "overview": "4月臨時会から継続審査だった水道・寄簡易水道の料金改定条例2件が、料金改定審査特別委員会報告を経て賛成多数で可決されました。",
+      "bills": [
+        {
+          "id": "2026-06-extra2-1",
+          "number": "議案第26号",
+          "title": "松田町水道事業給水条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "4月臨時会で継続審査。料金改定審査特別委員会報告を経て可決。一般質問では当初50%案から35%へ圧縮された経緯が問われていました。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+        },
+        {
+          "id": "2026-06-extra2-2",
+          "number": "議案第27号",
+          "title": "松田町寄簡易水道事業の設置等に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "4月臨時会で継続審査。料金改定審査特別委員会報告を経て可決。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+        },
+        {
+          "id": "2026-06-extra2-3",
+          "number": "議案第34号",
+          "title": "令和8年度松田町一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+        },
+        {
+          "id": "2026-06-extra2-4",
+          "number": "報告第6号",
+          "title": "専決処分の報告について（松田町消防団員等公務災害補償条例の一部を改正する条例）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+      ]
+    },
+    {
+      "id": "2026-07-extra3",
+      "name": "令和8年第3回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-07-28",
+      "endDate": "2026-07-28",
+      "status": "held",
+      "overview": "契約案件と古民家「旧安藤邸」の指定管理者指定を審議し、いずれも賛成全員で可決されました。",
+      "bills": [
+        {
+          "id": "2026-07-extra3-1",
+          "number": "議案第35号",
+          "title": "工事請負契約の締結について（令和7年度松田町立松田中学校屋内運動場改修工事（繰越明許））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803rinji.html"
+        },
+        {
+          "id": "2026-07-extra3-2",
+          "number": "議案第36号",
+          "title": "物品購入契約の締結について（令和8年度校務用IT機器（校務用パソコン等）購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "請負代金額803万円、条件付一般競争入札。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803rinji.html"
+        },
+        {
+          "id": "2026-07-extra3-3",
+          "number": "議案第37号",
+          "title": "松田町古民家「旧安藤邸」の指定管理者の指定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "産業厚生常任委員会報告を経て可決。指定期間は令和8年8月1日から令和13年3月31日まで。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803rinji.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0803rinji.html"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "startDate": "2026-09-02",
+      "endDate": "2026-09-10",
+      "status": "held",
+      "overview": "令和7年度決算9件が全て賛成全員で認定されました。一般質問ではボトルドウォーター事業の進捗、新松田駅北口再開発、指定管理政策が問われました。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "議案第38号",
+          "title": "松田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第39号",
+          "title": "松田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第40号",
+          "title": "松田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第41号",
+          "title": "松田町水道事業給水条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第42号",
+          "title": "松田町下水道条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第43号",
+          "title": "工事請負契約の締結について（令和8年度寄テニスコート整備工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第44号",
+          "title": "令和8年度松田町一般会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第45号",
+          "title": "令和8年度松田町介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第46号",
+          "title": "令和8年度松田町上水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第47号",
+          "title": "令和8年度松田町寄簡易水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第48号",
+          "title": "令和8年度松田町下水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "認定第1号",
+          "title": "令和7年度松田町一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "一般会計決算審査特別委員会報告を経て認定。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "認定第2号",
+          "title": "令和7年度松田町国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "認定第3号",
+          "title": "令和7年度松田町国民健康保険診療所事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "認定第4号",
+          "title": "令和7年度松田町介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "認定第5号",
+          "title": "令和7年度松田町用地取得特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "認定第6号",
+          "title": "令和7年度松田町後期高齢者医療特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "認定第7号",
+          "title": "令和7年度松田町上水道事業会計利益の処分及び決算の認定について",
+          "result": "利益の処分は原案可決・決算は認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "認定第8号",
+          "title": "令和7年度松田町寄簡易水道事業会計決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "認定第9号",
+          "title": "令和7年度松田町下水道事業会計決算の認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "同意第9号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "報告第7号",
+          "title": "健全化判断比率及び資金不足比率の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "報告第8号",
+          "title": "有限会社みやまの里の経営状況について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "発議第2号",
+          "title": "特別市の法制化反対を求める意見書の提出について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "井上栄一",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "地震災害等に対する町の対応について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "中津川定雄",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "「道の駅」の登録により期待される地域の活性化や経済効果について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "田代実",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "ボトルドウォーター生産施設整備事業の進捗について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "吉田功",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町の指定管理等に関する政策について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "武尾哲治",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "新松田駅北口地区市街地再開発事業の進捗状況について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "平野由里子",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "生涯学習の現状と今後について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        },
+        {
+          "member": "北村和士",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "子育て・教育で選ばれる町へ―子どもの育ちを支える施策とその効果検証について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+      ],
+      "notes": "一般質問は公式通告項目を掲載。答弁要旨は未掲載です。"
+    },
+    {
+      "id": "2026-10-extra4",
+      "name": "令和8年第4回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-10-30",
+      "endDate": "2026-10-30",
+      "status": "held",
+      "overview": "ボトルドウォーター生産施設整備工事の契約が賛成多数で可決されました。",
+      "bills": [
+        {
+          "id": "2026-10-extra4-1",
+          "number": "議案第49号",
+          "title": "工事請負契約の締結について（令和8年度松田町ボトルドウォーター生産施設整備工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804rinji.html"
+        },
+        {
+          "id": "2026-10-extra4-2",
+          "number": "議案第50号",
+          "title": "令和8年度松田町一般会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804rinji.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0804rinji.html"
+      ]
+    },
+    {
+      "id": "2026-11-extra5",
+      "name": "令和8年第5回臨時会",
+      "type": "臨時会",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "status": "held",
+      "overview": "給与条例改正と補正予算5件がいずれも賛成全員で可決されました。",
+      "bills": [
+        {
+          "id": "2026-11-extra5-1",
+          "number": "議案第51号",
+          "title": "松田町職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        },
+        {
+          "id": "2026-11-extra5-2",
+          "number": "議案第52号",
+          "title": "令和8年度松田町一般会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        },
+        {
+          "id": "2026-11-extra5-3",
+          "number": "議案第53号",
+          "title": "令和8年度松田町国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        },
+        {
+          "id": "2026-11-extra5-4",
+          "number": "議案第54号",
+          "title": "令和8年度松田町介護保険事業特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        },
+        {
+          "id": "2026-11-extra5-5",
+          "number": "議案第55号",
+          "title": "令和8年度松田町上水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        },
+        {
+          "id": "2026-11-extra5-6",
+          "number": "議案第56号",
+          "title": "令和8年度松田町下水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-10",
+      "status": "held",
+      "overview": "健康福祉センターを滞在型サウナ施設へ転用する計画をめぐる請願・陳情と第7次総合計画は継続審査。一般質問でも同計画の拙速さや財政負担が問われました。ボトルドウォーター生産施設条例・いじめ防止対策推進条例は賛成全員で可決、西平畑公園管理条例等2件は修正可決。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "請願第3号",
+          "title": "松田町健康福祉センターの滞在型サウナ施設等への転用計画の中止並びに健康福祉機能の維持・充実及び施設のあり方の再検討を求める請願書",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "産業厚生常任委員会付託。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "陳情第1号",
+          "title": "滞在型「サウナ・トトノウ」ツーリズム推進拠点整備運営事業計画の再検討を求める陳情",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "産業厚生常任委員会付託。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第57号",
+          "title": "松田町第7次総合計画基本構想及び基本計画について",
+          "result": "継続審査",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "第7次総合計画審査特別委員会付託。",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第58号",
+          "title": "松田町ボトルドウォーター生産施設の設置及び管理に関する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第59号",
+          "title": "松田町いじめ防止対策推進条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第60号",
+          "title": "松田町税条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第61号",
+          "title": "松田町西平畑公園の管理に関する条例の一部を改正する条例",
+          "result": "修正可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第62号",
+          "title": "松田町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第63号",
+          "title": "松田町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第64号",
+          "title": "松田町国民健康保険条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第65号",
+          "title": "松田町立幼稚園の設置に関する条例等の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第66号",
+          "title": "松田町寄簡易水道事業の設置等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第67号",
+          "title": "令和8年度松田町一般会計補正予算（第6号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第68号",
+          "title": "令和8年度松田町国民健康保険診療所事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第69号",
+          "title": "令和8年度松田町上水道事業会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第70号",
+          "title": "松田町やどりき中津川駐車場の設置及び管理に関する条例",
+          "result": "修正可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "議案第71号",
+          "title": "松田町寄自然休養村管理センターの設置及び管理に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "議案第72号",
+          "title": "松田町寄テニスコートの設置及び管理に関する条例の一部を改正する条例",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "議案第73号",
+          "title": "松田町寄自然休養村管理センター、松田町寄みやまグラウンド、松田町寄テニスコート及び松田町やどりき中津川駐車場の指定管理者の指定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成多数",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "報告第9号",
+          "title": "専決処分の報告について（損害賠償額の決定）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-21",
+          "number": "同意第10号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-22",
+          "number": "同意第11号",
+          "title": "人権擁護委員の推薦について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-23",
+          "number": "同意第12号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成全員",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "id": "2026-12-regular4-24",
+          "number": "選挙第1号",
+          "title": "松田町外三ケ町組合議会議員の選挙について",
+          "result": "指名推薦当選",
+          "detailStatus": "pending",
+          "vote": "―",
+          "summary": "",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        }
+      ],
+      "questions": [
+        {
+          "member": "田代実",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "健康福祉センター全面改修は慎重な対応を",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "吉田功",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町の政策について（寄の実証運行延期・新松田駅北口再開発）",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "中津川定雄",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町第7次総合計画の策定に向けた取り組みについて",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "井上栄一",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "松田町第7次総合計画（素案）について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "平野由里子",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "ハラスメント対策・健康福祉センター改修事業について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "北村和士",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "生涯学習センターの今後の在り方と利活用について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        },
+        {
+          "member": "武尾哲治",
+          "faction": "",
+          "kind": "一般質問",
+          "topic": "国・県補助金の積極的な活用と町の自主性を両立させる財政運営について",
+          "sourceUrl": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+      ],
+      "notes": "一般質問は公式通告項目を掲載。答弁要旨は未掲載です。請願・陳情・第7次総合計画は継続審査中です。"
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会（開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れ、資料は入れていません。",
+      "bills": [],
+      "questions": []
+    }
+  ],
+  "members": [
+    {
+      "name": "北村和士",
+      "faction": "無所属"
+    },
+    {
+      "name": "武尾哲治",
+      "faction": "無所属"
+    },
+    {
+      "name": "吉田功",
+      "faction": "無所属"
+    },
+    {
+      "name": "中津川定雄",
+      "faction": "無所属"
+    },
+    {
+      "name": "秋田谷光彦",
+      "faction": "無所属"
+    },
+    {
+      "name": "古谷星工人",
+      "faction": "無所属",
+      "role": "副議長"
+    },
+    {
+      "name": "平野由里子",
+      "faction": "無所属"
+    },
+    {
+      "name": "田代実",
+      "faction": "無所属"
+    },
+    {
+      "name": "井上栄一",
+      "faction": "無所属"
+    },
+    {
+      "name": "南雲まさ子",
+      "faction": "公明党",
+      "role": "議長"
+    },
+    {
+      "name": "飯田一",
+      "faction": "無所属"
+    },
+    {
+      "name": "寺嶋正",
+      "faction": "日本共産党"
+    }
+  ],
+  "memberNote": "定数12人・現員12人（欠員なし）。議長・南雲まさ子（公明党）、副議長・古谷星工人。党派は無所属10人、公明党1人、日本共産党1人です。",
+  "sources": [
+    {
+      "label": "松田町議会 公式サイト",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/"
+    },
+    {
+      "label": "令和8年審議結果",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/list39-930.html"
+    },
+    {
+      "label": "議員名簿",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/giinmeibo.html"
+    },
+    {
+      "label": "令和8年第1回定例会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0801teireikai.html"
+    },
+    {
+      "label": "令和8年第1回臨時会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0801rinji.html"
+    },
+    {
+      "label": "令和8年第2回定例会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0802teireikai.html"
+    },
+    {
+      "label": "令和8年第2回臨時会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0802rinji.html"
+    },
+    {
+      "label": "令和8年第3回臨時会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0803rinji.html"
+    },
+    {
+      "label": "令和8年第3回定例会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0803teireikai.html"
+    },
+    {
+      "label": "令和8年第4回臨時会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0804rinji.html"
+    },
+    {
+      "label": "令和8年第5回臨時会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0805rinji.html"
+    },
+    {
+      "label": "令和8年第4回定例会",
+      "url": "https://town.matsuda.kanagawa.jp/site/gikai/r0804teireikai.html"
+    }
+  ]
+}
