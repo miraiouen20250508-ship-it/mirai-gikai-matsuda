@@ -1,28 +1,18 @@
 name: CI
-
 on:
   push:
   pull_request:
-
 jobs:
-  build:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
-        with:
-          version: 9
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: pnpm
-          cache-dependency-path: web/pnpm-lock.yaml
-      - name: Install (web)
-        working-directory: web
-        run: pnpm install --frozen-lockfile
-      - name: Lint (web)
-        working-directory: web
-        run: pnpm lint
-      - name: Build (web)
-        working-directory: web
-        run: pnpm build
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
